@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0055-jump-game) |
+| [0334-increasing-triplet-subsequence](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0334-increasing-triplet-subsequence) |
 | [0455-assign-cookies](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0678-valid-parenthesis-string) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0334-increasing-triplet-subsequence) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0455-assign-cookies) |
@@ -562,4 +564,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1882-process-tasks-using-servers](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/1882-process-tasks-using-servers) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Khushiiiii22/Leetcode_solutions_python/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
